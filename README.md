@@ -9,9 +9,9 @@ This repository holds the **downloads** (see [Releases](../../releases)). The so
 with every screen explained, is on the website:
 **[Pragmatic Audio PEQ: the article](https://www.pragmaticaudio.com/articles/2026/10/pragmatic-audio-peq/)**.
 
-## What's new in 1.0.6 (build 66)
+## What's new in 1.0.6 (build 67)
 
-The same version is on the Mac (below) and in review on the App Store and Google Play.
+The Mac download below is build 67; build 66 is in review on the App Store and Google Play.
 
 - **Smart EQ and Auto EQ**, redesigned around the Pragmatic preference range, and **Design an EQ for this device**, fitted
   to what a DAC or dongle can hold.
@@ -20,6 +20,8 @@ The same version is on the Mac (below) and in review on the App Store and Google
 - **Channels**: swap left and right, play in mono, or set the balance (iPhone, iPad and Mac).
 - **Measurement EQ**: adjust the target (tilt, bass, treble, ear gain).
 - New live views: **Waterfall** and **Flight**. Settings > Experiments has a frequency sweep and the Research screen.
+- **Audio stream details** on iPhone and iPad now show the PEQ latency (the delay the app adds, now and on average) and
+  the latency iOS reports for the output itself (build 67).
 
 Each release page has the notes for that build.
 
@@ -29,7 +31,7 @@ Please try them and report what you find in [Issues](../../issues).
 
 | Platform | Get it | Status |
 |---|---|---|
-| **macOS** (Apple silicon and Intel, macOS 14 or newer) | [1.0.6 (66) DMG](https://github.com/jeromeof/PragmaticAudioPEQ-releases/releases/download/macos-v1.0.6/Pragmatic-Audio-PEQ-1.0.6-build66.dmg) · [release notes](../../releases/tag/macos-v1.0.6) | Signed by KONECKTA LIMITED; app and DMG notarized and stapled. |
+| **macOS** (Apple silicon and Intel, macOS 14 or newer) | [1.0.6 (67) DMG](https://github.com/jeromeof/PragmaticAudioPEQ-releases/releases/download/macos-v1.0.6/Pragmatic-Audio-PEQ-1.0.6-build67.dmg) · [release notes](../../releases/tag/macos-v1.0.6) | Signed by KONECKTA LIMITED; app and DMG notarized and stapled. |
 | **Windows 11** | [Microsoft Store](https://apps.microsoft.com/detail/9P6JN35GP30D) (works through Equalizer APO) · [full version 1.0.5 installer](../../releases/tag/windows-v1.0.5) | The full version installs its own audio component and needs administrator rights. |
 | **Android** | [Google Play](https://play.google.com/store/apps/details?id=com.pragmaticaudio.pragmatic_audio_peq) | |
 | **iPhone and iPad** (iOS 27 or later) | [Download on the App Store](https://apps.apple.com/us/app/pragmatic-audio-peq/id6818329288) | Available on the App Store. A physical device is required for live audio routing. |

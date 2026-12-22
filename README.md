@@ -11,7 +11,7 @@ with every screen explained, is on the website:
 
 ## What's new in 1.0.8 (build 72)
 
-The Mac download below is build 72.
+The Mac and Windows downloads below are build 72.
 
 - **Headphones are followed** on the Mac: with Pragmatic EQ as the output, plugging in headphones or connecting a USB DAC or
   Bluetooth device now moves the sound to them.
@@ -28,7 +28,7 @@ Please try them and report what you find in [Issues](../../issues).
 | Platform | Get it | Status |
 |---|---|---|
 | **macOS** (Apple silicon and Intel, macOS 14 or newer) | [1.0.8 (72) DMG](https://github.com/jeromeof/PragmaticAudioPEQ-releases/releases/download/macos-v1.0.8/Pragmatic-Audio-PEQ-1.0.8-build72.dmg) · [release notes](../../releases/tag/macos-v1.0.8) | Signed by KONECKTA LIMITED; app and DMG notarized and stapled. |
-| **Windows 11** | [Microsoft Store](https://apps.microsoft.com/detail/9P6JN35GP30D) (works through Equalizer APO) · [full version 1.0.5 installer](../../releases/tag/windows-v1.0.5) | The full version installs its own audio component and needs administrator rights. |
+| **Windows 11** | [Microsoft Store](https://apps.microsoft.com/detail/9P6JN35GP30D) (works through Equalizer APO) · [full version 1.0.8 (72) installer](../../releases/tag/windows-v1.0.8) | The full version installs its own audio component and needs administrator rights. |
 | **Android** | [Google Play](https://play.google.com/store/apps/details?id=com.pragmaticaudio.pragmatic_audio_peq) | |
 | **iPhone and iPad** (iOS 27 or later) | [Download on the App Store](https://apps.apple.com/us/app/pragmatic-audio-peq/id6818329288) | Available on the App Store. A physical device is required for live audio routing. |
 
